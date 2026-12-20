@@ -19,11 +19,11 @@ Full-stack multi-agent system using LangGraph, Python, FastAPI, and React.
 
 - **Languages:** JavaScript, TypeScript, Python, SQL
 - **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap
-- **Backend:** Node.js, Express.js, FastAPI
-- **Databases:** MySQL, MongoDB, PostgreSQL, Firebase, Supabase
-- **Testing & Code Quality:** Jest, Playwright, ESLint, Prettier
-- **Development Tools:** Git, GitHub, Docker, GitHub Actions, CI/CD
-- **Libraries & APIs:** Axios, Chart.js, REST APIs
+- **Backend:** Node.js, Express.js
+- **Databases:** MySQL, MongoDB
+- **Testing & Code Quality:** Jest, ESLint, Prettier
+- **Development Tools:** Git, GitHub, CI/CD
+- **Libraries & APIs:** Axios, REST APIs
 - **AI Development:** LangGraph, Claude API
 - **Architecture & Integration:** Microservices, Third-Party API Integrations
 
