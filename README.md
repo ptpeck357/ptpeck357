@@ -31,6 +31,10 @@ Full-stack multi-agent system using LangGraph, Python, FastAPI, and React.
 - **AI Development:** LangGraph, Claude API
 - **Architecture & Integration:** Microservices, Third-Party API Integrations
 
+## Beyond the Code
+
+Montana-raised and usually outdoors: hiking, skiing, fishing, or dirt biking. I've been taking photos since a Kodak camera on my 12th birthday, and the banner above is one of my shots.
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/petertpeck/)
