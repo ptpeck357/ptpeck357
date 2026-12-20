@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.jpg" alt="Sunset over mountain ridges near Grassy Mountain, Montana" width="100%" />
+</p>
+
 # Hi, I'm Peter Peck
 
 **Senior Web Application Developer | Full-Stack & Microservices Specialist in SaaS Environments**
