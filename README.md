@@ -2,7 +2,7 @@
 
 **Senior Web Application Developer | Full-Stack Engineer**
 
-Senior developer with 7+ years of experience building and scaling SaaS applications. Experienced in JavaScript, TypeScript, Node.js, microservices, API integrations, and CI/CD. Focused on clean code, maintainable architecture, and practical solutions.
+Senior developer with 7+ years of experience building and scaling SaaS applications. Experienced in JavaScript, TypeScript, Node.js, microservices, API integrations, and CI/CD. Focused on clean code, maintainable architecture, practical solutions, and mentoring teammates.
 
 ## Featured Projects
 
@@ -21,7 +21,7 @@ Full-stack multi-agent system using LangGraph, Python, FastAPI, and React.
 - **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap
 - **Backend:** Node.js, Express.js
 - **Databases:** MySQL, MongoDB
-- **Testing & Code Quality:** Jest, ESLint, Prettier
+- **Testing & Code Quality:** Jest, Unit Testing, ESLint, Prettier
 - **Development Tools:** Git, GitHub, CI/CD
 - **Libraries & APIs:** Axios, REST APIs
 - **AI Development:** LangGraph, Claude API
