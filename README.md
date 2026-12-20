@@ -1,6 +1,6 @@
 # Hi, I'm Peter Peck
 
-**Senior Web Application Developer | Full-Stack Engineer**
+**Senior Web Application Developer | Full-Stack & Microservices Specialist in SaaS Environments**
 
 Senior developer with 7+ years of experience building and scaling SaaS applications. Experienced in JavaScript, TypeScript, Node.js, microservices, API integrations, and CI/CD. Focused on clean code, maintainable architecture, practical solutions, and mentoring teammates.
 
