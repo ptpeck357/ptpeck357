@@ -1,8 +1,8 @@
 # Hi, I'm Peter Peck
 
-**Senior Web Application Developer | Full-Stack Engineer**
+**Senior Web Application Developer | Full-Stack & Microservices Specialist in SaaS Environments**
 
-Senior developer with 7+ years of experience building and scaling SaaS applications. Experienced in JavaScript, TypeScript, Node.js, microservices, API integrations, and CI/CD. Focused on clean code, maintainable architecture, and practical solutions.
+Senior developer with 7+ years of experience building and scaling SaaS applications. Experienced in JavaScript, TypeScript, Node.js, microservices, API integrations, and CI/CD. Focused on clean code, maintainable architecture, practical solutions, and mentoring teammates.
 
 ## Featured Projects
 
@@ -19,11 +19,11 @@ Full-stack multi-agent system using LangGraph, Python, FastAPI, and React.
 
 - **Languages:** JavaScript, TypeScript, Python, SQL
 - **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap
-- **Backend:** Node.js, Express.js, FastAPI
-- **Databases:** MySQL, MongoDB, PostgreSQL, Firebase, Supabase
-- **Testing & Code Quality:** Jest, Playwright, ESLint, Prettier
-- **Development Tools:** Git, GitHub, Docker, GitHub Actions, CI/CD
-- **Libraries & APIs:** Axios, Chart.js, REST APIs
+- **Backend:** Node.js, Express.js
+- **Databases:** MySQL, MongoDB
+- **Testing & Code Quality:** Jest, Unit Testing, ESLint, Prettier
+- **Development Tools:** Git, GitHub, CI/CD
+- **Libraries & APIs:** Axios, REST APIs
 - **AI Development:** LangGraph, Claude API
 - **Architecture & Integration:** Microservices, Third-Party API Integrations
 
